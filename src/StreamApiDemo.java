@@ -160,7 +160,7 @@ public class StreamApiDemo {
                 .mapToInt(name22 -> name22.length())
                 .sum();
         System.out.println("mapToInt() : " + totalLength);
-        System.out.println("this is a pull request");
+        System.out.println("this is a pull request #2");
     }
 
 }
